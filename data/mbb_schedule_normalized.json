@@ -422,9 +422,9 @@
     },
     {
       "date": "2026-12-02",
-      "time_local": "7:30 PM CST",
+      "time_local": null,
       "home_away": "H",
-      "nu_rank": null,
+      "nu_rank": 18,
       "opponent": "Ohio St.",
       "opp_rank": null,
       "title": "Ohio St.",
@@ -435,22 +435,34 @@
       "opp_logo": "https://storage.googleapis.com/huskers-com-prod/school_logos/YEScqmjlcgnbwq0yW7GRb2ze2m9f16HOkSaa7sti.svg",
       "tv_logo": "https://huskers.com/imgproxy/4sdAYop298a3pJN2yqAdR-2JLYgEEQcGQeo_VtjQHq0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNS8xMC8yOC9FdFZINkx1VTZMWko0M3VEczI5QWdwYjZQY1NXWkZSM2NXUFAyNDJiLnBuZw.png",
       "tv": [],
-      "status": "scheduled",
-      "result": null,
-      "result_css": null,
+      "status": "final",
+      "result": "L 75-85",
+      "result_css": "L",
       "notes": null,
       "links": [
-        {
-          "title": "Listen",
-          "href": "http://huskers.com/listen"
-        },
         {
           "title": "",
           "href": "https://huskers.com/sports/mens-basketball/foxsports.com/live"
         },
         {
-          "title": "Tickets",
-          "href": "https://huskers.evenue.net/event/B26/06"
+          "title": "Box Score (PDF)",
+          "href": "https://storage.googleapis.com/huskers-com-prod/2026/12/03/rXSF641dtVU6qftHFydGKWW5gPHmmofdmrQjGT8u.pdf"
+        },
+        {
+          "title": "Postgame Notes/Quotes",
+          "href": "https://huskers.com/postgame-notes-and-quotes-vs-ohio-state-12226"
+        },
+        {
+          "title": "Photo Gallery",
+          "href": "https://huskers.com/news/2026/12/02/mbb-vs-ohio-state-2026-photos"
+        },
+        {
+          "title": "Box Score",
+          "href": "https://huskers.com/boxscore/24996"
+        },
+        {
+          "title": "Recap",
+          "href": "https://huskers.com/news/2026/12/02/no-18-huskers-fall-to-buckeyes"
         }
       ]
     },
