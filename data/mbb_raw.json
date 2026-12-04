@@ -1,6 +1,6 @@
 {
   "source_url": "https://huskers.com/sports/mens-basketball/schedule",
-  "scraped_at": "2026-12-03T15:50:07.281766+00:00",
+  "scraped_at": "2026-12-04T15:55:14.533315+00:00",
   "items": [
     {
       "date": null,
@@ -513,7 +513,15 @@
         },
         {
           "title": "",
-          "href": "https://www.hbomax.com/"
+          "href": "https://www.hbomax.com/sport/2026-12-5/7f7235e8-f461-522d-b4e8-18db35b6616a"
+        },
+        {
+          "title": "Live Stats",
+          "href": "https://nebraska.statbroadcast.com/"
+        },
+        {
+          "title": "Preview",
+          "href": "https://huskers.com/news/2026/12/03/no-18-nebraska-travels-to-creighton-saturday-afternoon"
         }
       ],
       "divider_text": "at"
