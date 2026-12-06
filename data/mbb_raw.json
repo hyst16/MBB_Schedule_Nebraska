@@ -1,6 +1,6 @@
 {
   "source_url": "https://huskers.com/sports/mens-basketball/schedule",
-  "scraped_at": "2026-12-05T21:16:41.729868+00:00",
+  "scraped_at": "2026-12-06T16:20:46.736757+00:00",
   "items": [
     {
       "date": null,
@@ -494,9 +494,9 @@
     {
       "date": null,
       "date_text": "DEC 5",
-      "time_local": "12:00 PM CST",
+      "time_local": null,
       "venue_type": "A",
-      "nu_rank": null,
+      "nu_rank": 18,
       "opp_rank": null,
       "opponent_name": "Creighton",
       "city": "Omaha, Neb.",
@@ -504,8 +504,11 @@
       "nebraska_logo_url": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
       "opponent_logo_url": "https://storage.googleapis.com/huskers-com-prod/school_logos/tJc35zV7dakEvlyZv4uq5o9tqZOVSVdKHNVXHZeF.svg",
       "tv_network_logo_url": "https://huskers.com/imgproxy/10PKuQIS5DyM_YUQl7JW9QIZqMDcfxAM2eix5ZNhqbM/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNi8wMy8yMC9vY2V3TUVSc3VNSEF0dmhqY3NkMUp2NmpnQ2FkYmVUa2g4dkd2Mk5aLnBuZw.png",
-      "status": "scheduled",
-      "result": null,
+      "status": "final",
+      "result": {
+        "outcome": "W",
+        "sets": "78-73"
+      },
       "links": [
         {
           "title": "Listen",
@@ -520,8 +523,12 @@
           "href": "https://nebraska.statbroadcast.com/"
         },
         {
-          "title": "Preview",
+          "title": "Box Score",
           "href": "https://huskers.com/boxscore/25252"
+        },
+        {
+          "title": "Recap",
+          "href": "https://huskers.com/news/2026/12/05/no-18-huskers-top-creighton-78-73"
         }
       ],
       "divider_text": "at"
