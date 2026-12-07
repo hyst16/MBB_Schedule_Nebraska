@@ -512,7 +512,7 @@
       "date": "2026-12-08",
       "time_local": "7:00 PM CST",
       "home_away": "A",
-      "nu_rank": null,
+      "nu_rank": 24,
       "opponent": "Penn State",
       "opp_rank": null,
       "title": "Penn State",
@@ -535,6 +535,14 @@
         {
           "title": "",
           "href": "https://huskers.com/sports/mens-basketball/foxsports.com/live"
+        },
+        {
+          "title": "Live Stats",
+          "href": "https://nebraska.statbroadcast.com/"
+        },
+        {
+          "title": "Preview",
+          "href": "https://huskers.com/news/2026/12/07/huskers-finish-road-swing-at-penn-state-tuesday-night"
         }
       ]
     },
