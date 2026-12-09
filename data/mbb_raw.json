@@ -1,6 +1,6 @@
 {
   "source_url": "https://huskers.com/sports/mens-basketball/schedule",
-  "scraped_at": "2026-12-09T00:01:46.745312+00:00",
+  "scraped_at": "2026-12-09T22:23:46.118466+00:00",
   "items": [
     {
       "date": null,
@@ -536,7 +536,7 @@
     {
       "date": null,
       "date_text": "DEC 8",
-      "time_local": "7:00 PM CST",
+      "time_local": null,
       "venue_type": "A",
       "nu_rank": 24,
       "opp_rank": null,
@@ -546,8 +546,11 @@
       "nebraska_logo_url": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
       "opponent_logo_url": "https://storage.googleapis.com/huskers-com-prod/school_logos/qGn9HEVHVJ67A03lItqMSItxiyr1TLHXwLwNKoQv.svg",
       "tv_network_logo_url": "https://huskers.com/imgproxy/MDzkCaaDsbR-fAZyprDYtyUOfLPaDjTNc7LofkEBGn0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8xMC8wMy9JS3JPSFBwbHhPWU5PUHVmdVBvQ1lDTzNnZlp2WFF1YXpFV05qeFhYLmpwZw.jpg",
-      "status": "scheduled",
-      "result": null,
+      "status": "final",
+      "result": {
+        "outcome": "W",
+        "sets": "98-69"
+      },
       "links": [
         {
           "title": "Listen",
@@ -558,12 +561,16 @@
           "href": "https://huskers.com/sports/mens-basketball/foxsports.com/live"
         },
         {
-          "title": "Live Stats",
-          "href": "https://nebraska.statbroadcast.com/"
+          "title": "Box Score (PDF)",
+          "href": "https://storage.googleapis.com/huskers-com-prod/2026/12/09/3b6d5DG8HEriBgDFXsfIFR6ARtdrnaHq9Bg2hrh5.pdf"
         },
         {
-          "title": "Preview",
-          "href": "https://huskers.com/news/2026/12/07/huskers-finish-road-swing-at-penn-state-tuesday-night"
+          "title": "Box Score",
+          "href": "https://huskers.com/boxscore/25003"
+        },
+        {
+          "title": "Recap",
+          "href": "https://huskers.com/news/2026/12/08/no-24-huskers-dominate-nittany-lions-98-69"
         }
       ],
       "divider_text": "at"
@@ -686,8 +693,8 @@
           "href": "https://huskers.com/sports/mens-basketball/foxsports.com/live"
         },
         {
-          "title": "Tickets",
-          "href": "https://huskers.evenue.net/event/B26/09"
+          "title": "Sold Out! Buy on SeatGeek",
+          "href": "http://seatgeek.com/e/events/18410272?aid=16101&pid=sell_out_page_social&rid=46386&utm_medium=partnership&utm_source=nebraska_sponsorship&utm_campaign=integration"
         }
       ],
       "divider_text": "vs."
@@ -717,8 +724,8 @@
           "href": "https://www.paramountplus.com/"
         },
         {
-          "title": "Tickets",
-          "href": "https://huskers.evenue.net/event/B26/10"
+          "title": "Sold Out! Buy on SeatGeek",
+          "href": "http://seatgeek.com/e/events/18600271?aid=16101&pid=sell_out_page_social&rid=46389&utm_medium=partnership&utm_source=nebraska_sponsorship&utm_campaign=integration"
         }
       ],
       "divider_text": "vs."
@@ -748,8 +755,8 @@
           "href": "https://www.peacocktv.com/"
         },
         {
-          "title": "Tickets",
-          "href": "https://huskers.evenue.net/event/B26/11"
+          "title": "Sold Out! Buy on SeatGeek",
+          "href": "http://seatgeek.com/e/events/18600270?aid=16101&pid=sell_out_page_social&rid=46392&utm_medium=partnership&utm_source=nebraska_sponsorship&utm_campaign=integration"
         }
       ],
       "divider_text": "vs."
@@ -837,8 +844,8 @@
           "href": "https://huskers.com/sports/mens-basketball/foxsports.com/live"
         },
         {
-          "title": "Tickets",
-          "href": "https://huskers.evenue.net/event/B26/12"
+          "title": "Sold Out! Buy on SeatGeek",
+          "href": "http://seatgeek.com/e/events/18600267?aid=16101&pid=sell_out_page_social&rid=46403&utm_medium=partnership&utm_source=nebraska_sponsorship&utm_campaign=integration"
         }
       ],
       "divider_text": "vs."
@@ -895,8 +902,8 @@
           "href": "https://huskers.com/sports/mens-basketball/foxsports.com/live"
         },
         {
-          "title": "Tickets",
-          "href": "https://huskers.evenue.net/event/B26/13"
+          "title": "Sold Out! Buy on SeatGeek",
+          "href": "http://seatgeek.com/e/events/18600272?aid=16101&pid=sell_out_page_social&rid=46409&utm_medium=partnership&utm_source=nebraska_sponsorship&utm_campaign=integration"
         }
       ],
       "divider_text": "vs."
@@ -980,8 +987,8 @@
           "href": "https://huskers.com/sports/mens-basketball/foxsports.com/live"
         },
         {
-          "title": "Tickets",
-          "href": "https://huskers.evenue.net/event/B26/14"
+          "title": "Sold Out! Buy on SeatGeek",
+          "href": "http://seatgeek.com/e/events/18600268?aid=16101&pid=sell_out_page_social&rid=46424&utm_medium=partnership&utm_source=nebraska_sponsorship&utm_campaign=integration"
         }
       ],
       "divider_text": "vs."
