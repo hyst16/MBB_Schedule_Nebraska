@@ -1,6 +1,6 @@
 {
   "source_url": "https://huskers.com/sports/mens-basketball/schedule",
-  "scraped_at": "2026-12-12T23:03:26.900290+00:00",
+  "scraped_at": "2026-12-13T05:10:44.211267+00:00",
   "items": [
     {
       "date": null,
@@ -578,7 +578,7 @@
     {
       "date": null,
       "date_text": "DEC 12",
-      "time_local": "6:00 PM CST",
+      "time_local": null,
       "venue_type": "N",
       "nu_rank": null,
       "opp_rank": null,
@@ -588,8 +588,11 @@
       "nebraska_logo_url": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
       "opponent_logo_url": "https://storage.googleapis.com/huskers-com-prod/school_logos/Y01rI1Vuns325VLLO4nki9glGdMYF1kv2p0aPJMq.svg",
       "tv_network_logo_url": "https://huskers.com/imgproxy/ThrFr9H6DGDJnDNkHLRXYivQfEoPnQGCbKt4VaNIGT4/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvaHR0cHM6L3MzLnVzLWVhc3QtMi5hbWF6b25hd3MuY29tL3NpZGVhcm0ubmV4dGdlbi5zaXRlcy9odXNrZXJzLmNvbS9pbWFnZXMvMjAyMC8zLzIvRVNQTlUucG5nL0xJeVNpSW9MMElyZXNMMFJzVzd4dUZ5SGlDRXd1aTdCQ3FoWmRsQnEucG5n.png",
-      "status": "scheduled",
-      "result": null,
+      "status": "final",
+      "result": {
+        "outcome": "W",
+        "sets": "83-75"
+      },
       "links": [
         {
           "title": "Tickets",
@@ -602,6 +605,18 @@
         {
           "title": "",
           "href": "https://www.espn.com/watch/"
+        },
+        {
+          "title": "Live Stats",
+          "href": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921690"
+        },
+        {
+          "title": "Box Score",
+          "href": "https://huskers.com/boxscore/25173"
+        },
+        {
+          "title": "Recap",
+          "href": "https://huskers.com/news/2026/12/12/no-24-rallies-for-ot-win-over-missouri"
         }
       ],
       "divider_text": "vs."
