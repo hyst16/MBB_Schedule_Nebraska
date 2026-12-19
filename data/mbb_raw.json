@@ -1,6 +1,6 @@
 {
   "source_url": "https://huskers.com/sports/mens-basketball/schedule",
-  "scraped_at": "2026-12-18T18:04:46.849783+00:00",
+  "scraped_at": "2026-12-19T13:12:31.966224+00:00",
   "items": [
     {
       "date": null,
@@ -825,7 +825,7 @@
     {
       "date": null,
       "date_text": "JAN 13",
-      "time_local": "10:00 PM CST",
+      "time_local": "9:00 PM CST",
       "venue_type": "A",
       "nu_rank": null,
       "opp_rank": null,
@@ -834,7 +834,7 @@
       "arena": "Alaska Airlines Arena",
       "nebraska_logo_url": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
       "opponent_logo_url": "https://storage.googleapis.com/huskers-com-prod/school_logos/gsl3WSxeufDtOburgAqggycnHP3L93DsJyfS6pMN.svg",
-      "tv_network_logo_url": "https://huskers.com/imgproxy/MDzkCaaDsbR-fAZyprDYtyUOfLPaDjTNc7LofkEBGn0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8xMC8wMy9JS3JPSFBwbHhPWU5PUHVmdVBvQ1lDTzNnZlp2WFF1YXpFV05qeFhYLmpwZw.jpg",
+      "tv_network_logo_url": "https://huskers.com/imgproxy/X_a1OYnM7lV1C9qG5uSNdFjwhijsF0JUyz6lXX36L-Y/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNi8xMi8xOC9HSnRkSHF4RjZyblFzRFZ2cEFVQUo1R1cwNWlwVm16eERpdzZ0MnF6LmpwZw.jpg",
       "status": "scheduled",
       "result": null,
       "links": [
