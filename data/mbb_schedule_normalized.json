@@ -648,7 +648,7 @@
     },
     {
       "date": "2026-12-20",
-      "time_local": "3:00 PM CST",
+      "time_local": null,
       "home_away": "H",
       "nu_rank": null,
       "opponent": "FDU",
@@ -661,9 +661,9 @@
       "opp_logo": "https://huskers.com/imgproxy/2c_Cu7xkh9ETkl53Ugk4gOocPBIk4DIeSvyvm6SbOHE/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNi8wOC8xNy9rcWlpbVNhQ3d5T0NGNTZBWWRMNDR5T2haU1pHNVNUSFY4VzZIcmJ5LnBuZw.png",
       "tv_logo": "https://huskers.com/imgproxy/MDzkCaaDsbR-fAZyprDYtyUOfLPaDjTNc7LofkEBGn0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8xMC8wMy9JS3JPSFBwbHhPWU5PUHVmdVBvQ1lDTzNnZlp2WFF1YXpFV05qeFhYLmpwZw.jpg",
       "tv": [],
-      "status": "scheduled",
-      "result": null,
-      "result_css": null,
+      "status": "final",
+      "result": "W 99-57",
+      "result_css": "W",
       "notes": null,
       "links": [
         {
@@ -675,8 +675,16 @@
           "href": "https://huskers.com/sports/mens-basketball/foxsports.com/live"
         },
         {
-          "title": "Tickets",
-          "href": "https://huskers.evenue.net/event/B26/08"
+          "title": "Box Score (PDF)",
+          "href": "https://storage.googleapis.com/huskers-com-prod/2026/12/20/TlhyLe9vjYNppoPv3CLBHMag9otMXDe5BoXE4Mbw.pdf"
+        },
+        {
+          "title": "Box Score",
+          "href": "https://huskers.com/boxscore/25325"
+        },
+        {
+          "title": "Recap",
+          "href": "https://huskers.com/news/2026/12/20/fragers-historic-night-powers-huskers-past-knights"
         }
       ]
     },
