@@ -1,6 +1,6 @@
 {
   "source_url": "https://huskers.com/sports/mens-basketball/schedule",
-  "scraped_at": "2026-12-30T20:12:22.157746+00:00",
+  "scraped_at": "2026-12-31T15:18:12.318985+00:00",
   "items": [
     {
       "date": null,
@@ -716,7 +716,7 @@
     {
       "date": null,
       "date_text": "DEC 30",
-      "time_local": "1:00 PM CST",
+      "time_local": null,
       "venue_type": "H",
       "nu_rank": null,
       "opp_rank": null,
@@ -726,8 +726,11 @@
       "nebraska_logo_url": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
       "opponent_logo_url": "https://huskers.com/imgproxy/tIV6SFELzs0aTZ53EJmV_5LUFyEumwbmX6I7iunldgY/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyNi8wOC8xOC95QWRuZzVzZFl2ZE5BY2tDQll1anhFck92RkJUWTNhck01SUFIQ1NoLnBuZw.png",
       "tv_network_logo_url": "https://huskers.com/imgproxy/MDzkCaaDsbR-fAZyprDYtyUOfLPaDjTNc7LofkEBGn0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8xMC8wMy9JS3JPSFBwbHhPWU5PUHVmdVBvQ1lDTzNnZlp2WFF1YXpFV05qeFhYLmpwZw.jpg",
-      "status": "scheduled",
-      "result": null,
+      "status": "final",
+      "result": {
+        "outcome": "W",
+        "sets": "93-53"
+      },
       "links": [
         {
           "title": "Listen",
@@ -738,8 +741,20 @@
           "href": "https://huskers.com/sports/mens-basketball/foxsports.com/live"
         },
         {
-          "title": "Sold Out! Buy on SeatGeek",
-          "href": "http://seatgeek.com/e/events/18410272?aid=16101&pid=sell_out_page_social&rid=46386&utm_medium=partnership&utm_source=nebraska_sponsorship&utm_campaign=integration"
+          "title": "Box Score (PDF)",
+          "href": "https://storage.googleapis.com/huskers-com-prod/2026/12/30/jad8jBpwxzcJv5e1gLUncMAe3ecm2eDVsjrukSfL.pdf"
+        },
+        {
+          "title": "Notes/Quotes",
+          "href": "https://huskers.com/postgame-notesquotes-vs-new-haven-123026"
+        },
+        {
+          "title": "Box Score",
+          "href": "https://huskers.com/boxscore/25326"
+        },
+        {
+          "title": "Recap",
+          "href": "https://huskers.com/news/2026/12/30/huskers-sprint-past-chargers-93-53"
         }
       ],
       "divider_text": "vs."
@@ -1010,7 +1025,7 @@
     {
       "date": null,
       "date_text": "FEB 6",
-      "time_local": "1:30 or 5 or 7 PM",
+      "time_local": "2:30 or 4:30 or 7 PM",
       "venue_type": "H",
       "nu_rank": null,
       "opp_rank": null,
