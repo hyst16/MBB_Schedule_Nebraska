@@ -554,7 +554,7 @@
       "date": "2026-12-12",
       "time_local": null,
       "home_away": "N",
-      "nu_rank": null,
+      "nu_rank": 24,
       "opponent": "Missouri",
       "opp_rank": null,
       "title": "Missouri",
@@ -600,7 +600,7 @@
       "date": "2026-12-17",
       "time_local": null,
       "home_away": "H",
-      "nu_rank": null,
+      "nu_rank": 21,
       "opponent": "Mount St. Mary's",
       "opp_rank": null,
       "title": "Mount St. Mary's",
@@ -650,7 +650,7 @@
       "date": "2026-12-20",
       "time_local": null,
       "home_away": "H",
-      "nu_rank": null,
+      "nu_rank": 21,
       "opponent": "FDU",
       "opp_rank": null,
       "title": "FDU",
@@ -692,7 +692,7 @@
       "date": "2026-12-30",
       "time_local": null,
       "home_away": "H",
-      "nu_rank": null,
+      "nu_rank": 20,
       "opponent": "New Haven",
       "opp_rank": null,
       "title": "New Haven",
@@ -738,9 +738,9 @@
       "date": "2027-01-02",
       "time_local": "2:45 PM CST",
       "home_away": "H",
-      "nu_rank": null,
+      "nu_rank": 20,
       "opponent": "Michigan St.",
-      "opp_rank": null,
+      "opp_rank": 5,
       "title": "Michigan St.",
       "arena": "Pinnacle Bank Arena",
       "city": "Lincoln, Neb.",
@@ -765,6 +765,10 @@
         {
           "title": "Sold Out! Buy on SeatGeek",
           "href": "http://seatgeek.com/e/events/18600271?aid=16101&pid=sell_out_page_social&rid=46389&utm_medium=partnership&utm_source=nebraska_sponsorship&utm_campaign=integration"
+        },
+        {
+          "title": "Live Stats",
+          "href": "https://www.statbroadcast.com/events/statmonitr.php?gid=neb"
         }
       ]
     },

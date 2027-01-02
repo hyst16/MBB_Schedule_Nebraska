@@ -1,6 +1,6 @@
 {
   "source_url": "https://huskers.com/sports/mens-basketball/schedule",
-  "scraped_at": "2027-01-01T20:50:17.858509+00:00",
+  "scraped_at": "2027-01-02T14:26:58.178518+00:00",
   "items": [
     {
       "date": null,
@@ -580,7 +580,7 @@
       "date_text": "DEC 12",
       "time_local": null,
       "venue_type": "N",
-      "nu_rank": null,
+      "nu_rank": 24,
       "opp_rank": null,
       "opponent_name": "Missouri",
       "city": "Kansas City, Mo.",
@@ -626,7 +626,7 @@
       "date_text": "DEC 17",
       "time_local": null,
       "venue_type": "H",
-      "nu_rank": null,
+      "nu_rank": 21,
       "opp_rank": null,
       "opponent_name": "Mount St. Mary's",
       "city": "Lincoln, Neb.",
@@ -676,7 +676,7 @@
       "date_text": "DEC 20",
       "time_local": null,
       "venue_type": "H",
-      "nu_rank": null,
+      "nu_rank": 21,
       "opp_rank": null,
       "opponent_name": "FDU",
       "city": "Lincoln, Neb.",
@@ -718,7 +718,7 @@
       "date_text": "DEC 30",
       "time_local": null,
       "venue_type": "H",
-      "nu_rank": null,
+      "nu_rank": 20,
       "opp_rank": null,
       "opponent_name": "New Haven",
       "city": "Lincoln, Neb.",
@@ -764,8 +764,8 @@
       "date_text": "JAN 2",
       "time_local": "2:45 PM CST",
       "venue_type": "H",
-      "nu_rank": null,
-      "opp_rank": null,
+      "nu_rank": 20,
+      "opp_rank": 5,
       "opponent_name": "Michigan St.",
       "city": "Lincoln, Neb.",
       "arena": "Pinnacle Bank Arena",
@@ -786,6 +786,10 @@
         {
           "title": "Sold Out! Buy on SeatGeek",
           "href": "http://seatgeek.com/e/events/18600271?aid=16101&pid=sell_out_page_social&rid=46389&utm_medium=partnership&utm_source=nebraska_sponsorship&utm_campaign=integration"
+        },
+        {
+          "title": "Live Stats",
+          "href": "https://www.statbroadcast.com/events/statmonitr.php?gid=neb"
         }
       ],
       "divider_text": "vs."
